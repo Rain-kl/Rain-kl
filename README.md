@@ -13,6 +13,10 @@
 I'm coding some interesting little things here.
 
 
+<p align="center">
+<img width="800" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rain-kl&theme=github-compact&hide_border=true&area=true" />
+</p>
+
 #### 🔨 Code with
 
 ![](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
